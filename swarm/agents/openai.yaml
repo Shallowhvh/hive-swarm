@@ -1,0 +1,7 @@
+interface:
+  display_name: HIVE Swarm
+  short_description: Coordinate parallel agents and verify their results
+  default_prompt: Use $swarm to split my goal across agents, verify the work, and
+    deliver one result.
+policy:
+  allow_implicit_invocation: false
